@@ -8,7 +8,7 @@
 
 ## Pipeline
 <p align="center">
-  <img src="Mental-Health-main/mental_health_gen/pipelines/pipeline.png" alt="Pipeline overview" width="width:100%"><br>
+  <img src="pipeline.png" alt="Pipeline overview" width="width:100%"><br>
   <em>Figure 1: Overall pipeline.</em>
 </p>
 
