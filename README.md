@@ -1,11 +1,5 @@
 # Neuro-CAT
 
-<h1 align="center">⚠️ PARTIAL CODE AVAILABLE</h1>
-
-<p align="center">
-<em>The repository is under active maintenance.</em>
-</p>
-
 ## Pipeline
 <p align="center">
   <img src="pipeline.png" alt="Pipeline overview" width="width:100%"><br>
